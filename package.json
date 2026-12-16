@@ -1,0 +1,19 @@
+{
+  "name": "orbitmail",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "next": "16.5.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.183.0",
+    "jose": "^6.1.0",
+    "lucide-react": "^0.577.0"
+  }
+}

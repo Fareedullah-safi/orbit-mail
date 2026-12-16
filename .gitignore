@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+!.env.example
+
+.env*
+!.env.example
+
+.env*
+!.env.example
+node_modules/
+.next/
